@@ -1,0 +1,30 @@
+{
+  "name": "yumaforge",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "YumaForge: Live Bittensor Finney (v600) Consensus Auditor, Yuma v2/v3 + Liquid Alpha Adversarial Stress-Test Engine, dTAO AMM Shock Simulator & 6-Tool MCP Server",
+  "bin": {
+    "yumaforge": "./cli/yumaforge.mjs"
+  },
+  "scripts": {
+    "test:scale": "node --test tests/scale_live.test.mjs",
+    "test:yuma": "node --test tests/yuma_engine.test.mjs",
+    "test:audit": "node --test tests/audit_and_cli.test.mjs",
+    "test:mcp": "node mcp/yumaforge-mcp.mjs --self-test",
+    "snapshot:finney": "node scripts/fetch_finney_snapshot.mjs",
+    "web:build": "node scripts/build_web.mjs",
+    "test:web": "node scripts/verify_web_e2e.mjs",
+    "test:all": "npm run test:yuma && npm run test:scale && npm run test:audit && npm run test:mcp && npm run test:web"
+  },
+  "keywords": [
+    "bittensor",
+    "subtensor",
+    "yuma-consensus",
+    "liquid-alpha",
+    "dtao",
+    "weight-copying",
+    "mcp",
+    "developer-tools"
+  ],
+  "license": "MIT"
+}

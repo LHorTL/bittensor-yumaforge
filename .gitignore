@@ -1,0 +1,7 @@
+node_modules/
+web/dist/
+.env
+.env.*
+*.local.json
+tmp/
+.DS_Store

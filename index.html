@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YumaForge — Live Bittensor Finney Consensus Auditor, Yuma v2/v3 Stress Lab &amp; dTAO Simulator</title>
+    <meta
+      name="description"
+      content="Zero-wallet browser workbench, CI CLI, and 6-tool MCP server connecting directly to Bittensor Finney Mainnet (node-subtensor v600) to audit validator weight-copying, replay Yuma v2/v3 + Liquid Alpha, and stress-test dTAO AMM liquidity."
+    />
+    <link rel="stylesheet" href="./styles.css?v=611c3bcd" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="header-main">
+          <span class="title-bar" aria-hidden="true"></span>
+          <div>
+            <h1 class="title">YumaForge</h1>
+            <p class="subtitle">
+              Live Bittensor Finney (Subtensor v600) Consensus Auditor, Weight-Copying Detector &amp; Yuma v2/v3 Adversarial Stress Lab
+            </p>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span id="rpc-badge" class="badge badge-neutral">Connecting to Finney RPC...</span>
+          <a class="btn btn-secondary" href="https://github.com/LHorTL/bittensor-yumaforge" target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+          <button id="btn-refresh-finney" type="button" class="btn btn-primary">Refresh Live Finney</button>
+        </div>
+      </header>
+
+      <section class="metrics-strip" aria-label="Live Bittensor Finney Telemetry">
+        <div class="metric">
+          <span class="metric-label">Finney Mainnet Block</span>
+          <strong id="m-block" class="metric-value mono">--</strong>
+          <span id="m-runtime" class="metric-sub mono">node-subtensor v600</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Active dTAO Subnets</span>
+          <strong id="m-subnets" class="metric-value mono">--</strong>
+          <span class="metric-sub">Direct CORS SCALE decode</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Total Subnet TAO Pools</span>
+          <strong id="m-pool-tao" class="metric-value mono">--</strong>
+          <span class="metric-sub">Live AMM reserves</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Audited Subnet Grade</span>
+          <strong id="m-grade" class="metric-value mono">--</strong>
+          <span id="m-grade-sub" class="metric-sub">SN1 baseline</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Weight-Copying Stake</span>
+          <strong id="m-copy-share" class="metric-value mono">--</strong>
+          <span id="m-nakamoto" class="metric-sub mono">Nakamoto(51%) = --</span>
+        </div>
+      </section>
+
+      <div id="rpc-notice" class="notice" role="status" aria-live="polite" hidden></div>
+
+      <main class="tabs-shell">
+        <div
+          class="tablist"
+          role="tablist"
+          focusgroup="tablist nomemory"
+          aria-label="YumaForge Workbench Sections"
+        >
+          <button
+            type="button"
+            role="tab"
+            id="tab-explorer"
+            aria-selected="true"
+            focusgroupstart
+            data-panel="panel-explorer"
+          >
+            Live Finney Subnets
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-auditor"
+            aria-selected="false"
+            data-panel="panel-auditor"
+          >
+            Consensus &amp; Weight-Copying Auditor
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-stress"
+            aria-selected="false"
+            data-panel="panel-stress"
+          >
+            Yuma v2/v3 &amp; dTAO Stress Lab
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-tooling"
+            aria-selected="false"
+            data-panel="panel-tooling"
+          >
+            CLI CI-Gate &amp; MCP Server
+          </button>
+        </div>
+
+        <div class="panels-stack">
+          <!-- TAB 1: Live Finney Subnets -->
+          <section id="panel-explorer" role="tabpanel" aria-labelledby="tab-explorer">
+            <div class="panel-inner">
+              <div class="section-head">
+                <div>
+                  <h2>Live Bittensor Finney dTAO Subnets</h2>
+                  <p class="section-desc">
+                    Decoded directly from <code class="mono">SubnetInfoRuntimeApi_get_all_dynamic_info</code> on
+                    <code class="mono">entrypoint-finney.opentensor.ai</code> using zero-dependency Substrate SCALE. Click
+                    <strong>Audit Live</strong> on any subnet to fetch its live neurons, weights, and bonds.
+                  </p>
+                </div>
+                <div class="controls-inline">
+                  <span id="subnets-count-note" class="muted mono"></span>
+                  <label class="sr-only" for="subnet-search">Filter subnets</label>
+                  <input id="subnet-search" type="search" class="input" placeholder="Filter by NetUID or name..." />
+                  <label class="sr-only" for="subnet-sort">Sort subnets</label>
+                  <select id="subnet-sort" class="select">
+                    <option value="taoIn">Sort: TAO Reserve</option>
+                    <option value="spotPriceTao">Sort: Alpha Price</option>
+                    <option value="taoInEmissionPerBlock">Sort: Emission/Block</option>
+                    <option value="netuid">Sort: NetUID</option>
+                  </select>
+                </div>
+              </div>
+
+              <div tabindex="0" role="region" aria-labelledby="subnets-caption" class="table-wrapper">
+                <table class="data-table subnets-table">
+                  <caption id="subnets-caption" class="sr-only">Live Bittensor Finney Mainnet dTAO Subnets</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Subnet</th>
+                      <th scope="col">TAO Reserve</th>
+                      <th scope="col">Alpha Reserve</th>
+                      <th scope="col">Spot Price (TAO)</th>
+                      <th scope="col">Emission / Block</th>
+                      <th scope="col">Tempo</th>
+                      <th scope="col">Live Audit</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbody-subnets">
+                    <tr>
+                      <td colspan="7" class="muted">Loading live Bittensor Finney subnets...</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- TAB 2: Consensus & Weight-Copying Auditor -->
+          <section id="panel-auditor" role="tabpanel" aria-labelledby="tab-auditor" hidden="until-found">
+            <div class="panel-inner">
+              <div class="section-head">
+                <div>
+                  <h2>Live Subnet Consensus &amp; Weight-Copying Collusion Auditor</h2>
+                  <p class="section-desc">
+                    Fetches live <code class="mono">NeuronInfoRuntimeApi_get_neurons(netuid)</code> directly from Finney Mainnet,
+                    computes Nakamoto (51% &kappa;), Gini inequality, pairwise validator cosine similarity, and replays exact Yuma v3 math.
+                  </p>
+                </div>
+                <div class="controls-inline">
+                  <label class="inline-label" for="audit-netuid">NetUID</label>
+                  <input id="audit-netuid" type="number" min="1" max="256" value="1" class="input input-narrow mono" />
+                  <label class="inline-label" for="audit-threshold">Cosine &ge;</label>
+                  <select id="audit-threshold" class="select">
+                    <option value="0.985" selected>0.985 (Strict)</option>
+                    <option value="0.95">0.950 (Watch)</option>
+                    <option value="0.995">0.995 (Exact Copy)</option>
+                  </select>
+                  <button id="btn-run-audit" type="button" class="btn btn-primary">Audit Live on Finney</button>
+                </div>
+              </div>
+
+              <dl class="kv-grid" id="audit-summary-grid">
+                <div class="kv-item">
+                  <dt>Audited Subnet &amp; Health Score</dt>
+                  <dd class="mono" id="aud-title">--</dd>
+                </div>
+                <div class="kv-item">
+                  <dt>UIDs / Validators Setting Weights</dt>
+                  <dd class="mono" id="aud-counts">--</dd>
+                </div>
+                <div class="kv-item">
+                  <dt>Nakamoto (51% &kappa;) &amp; Stake Gini</dt>
+                  <dd class="mono" id="aud-decent">--</dd>
+                </div>
+                <div class="kv-item">
+                  <dt>Yuma v3 Live Replay Correlation</dt>
+                  <dd class="mono" id="aud-parity">--</dd>
+                </div>
+                <div class="kv-item">
+                  <dt>Flagged Weight-Copying Pairs</dt>
+                  <dd class="mono" id="aud-copying">--</dd>
+                </div>
+                <div class="kv-item">
+                  <dt>dTAO 10% Alpha Unstake Shock</dt>
+                  <dd class="mono" id="aud-dtao">--</dd>
+                </div>
+              </dl>
+
+              <div class="section-head section-gap">
+                <h2>Automated Consensus Risk Findings</h2>
+                <span class="muted" id="audit-source-tag">Source: Live Finney RPC</span>
+              </div>
+              <ul id="audit-findings-list" class="findings-list"></ul>
+
+              <div class="section-head section-gap">
+                <h2>Detected High-Similarity Validator Weight Pairs</h2>
+                <span class="muted">Flags validators with near-identical sparse weight vectors (&ge; 5 non-zero targets)</span>
+              </div>
+              <div tabindex="0" role="region" aria-labelledby="copy-caption" class="table-wrapper">
+                <table class="data-table copy-table">
+                  <caption id="copy-caption" class="sr-only">High cosine similarity validator pairs</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Validator Pair</th>
+                      <th scope="col">Cosine Similarity</th>
+                      <th scope="col">Combined Stake</th>
+                      <th scope="col">Update Lag (Blocks)</th>
+                      <th scope="col">Likely Leader</th>
+                      <th scope="col">Shared Targets</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbody-copy-pairs"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- TAB 3: Yuma v2/v3 & dTAO Stress Lab -->
+          <section id="panel-stress" role="tabpanel" aria-labelledby="tab-stress" hidden="until-found">
+            <div class="panel-inner">
+              <div class="section-head">
+                <div>
+                  <h2>Interactive Yuma v2/v3 + Liquid Alpha &amp; dTAO Adversarial Stress Lab</h2>
+                  <p class="section-desc">
+                    Tune subtensor hyperparameters live in your browser to test cartel &kappa; takeover boundaries, Liquid Alpha
+                    weight-copier penalties, Sybil miner dilution, and constant-product dTAO AMM slippage (<code class="mono">TAO_in &times; Alpha_in = k</code>).
+                  </p>
+                </div>
+                <button id="btn-reset-stress" type="button" class="btn btn-secondary">Reset Defaults</button>
+              </div>
+
+              <div class="sliders-grid">
+                <label class="slider-field">
+                  <span class="slider-head"><span>Consensus Majority &kappa;</span><strong class="mono" id="val-kappa">0.50</strong></span>
+                  <input id="sl-kappa" type="range" min="0.30" max="0.80" step="0.05" value="0.50" />
+                </label>
+                <label class="slider-field">
+                  <span class="slider-head"><span>Liquid Alpha Low (&alpha;_low)</span><strong class="mono" id="val-alow">0.10</strong></span>
+                  <input id="sl-alow" type="range" min="0.05" max="0.50" step="0.05" value="0.10" />
+                </label>
+                <label class="slider-field">
+                  <span class="slider-head"><span>Liquid Alpha High (&alpha;_high)</span><strong class="mono" id="val-ahigh">0.90</strong></span>
+                  <input id="sl-ahigh" type="range" min="0.70" max="0.98" step="0.02" value="0.90" />
+                </label>
+                <label class="slider-field">
+                  <span class="slider-head"><span>Cartel Stake Share</span><strong class="mono" id="val-cartel">35%</strong></span>
+                  <input id="sl-cartel" type="range" min="10" max="75" step="5" value="35" />
+                </label>
+                <label class="slider-field">
+                  <span class="slider-head"><span>dTAO Whale Unstake Shock</span><strong class="mono" id="val-shock">15%</strong></span>
+                  <input id="sl-shock" type="range" min="5" max="50" step="5" value="15" />
+                </label>
+              </div>
+
+              <div class="section-head section-gap">
+                <h2>6 Adversarial Consensus Scenarios (Live Computed)</h2>
+                <span class="muted mono" id="stress-pool-ref">Pool Baseline: Live Audited Subnet Reserves</span>
+              </div>
+
+              <div tabindex="0" role="region" aria-labelledby="stress-caption" class="table-wrapper">
+                <table class="data-table stress-table">
+                  <caption id="stress-caption" class="sr-only">Adversarial Bittensor Yuma v2/v3 stress test results</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Adversarial Scenario</th>
+                      <th scope="col">Verdict</th>
+                      <th scope="col">Quantitative Impact</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbody-stress"></tbody>
+                </table>
+              </div>
+
+              <div class="section-head section-gap">
+                <h2>Cartel Incentive Extraction Curve vs &kappa; Clipping Boundary</h2>
+                <span class="muted">Shows exact discontinuous takeover when cartel stake crosses &kappa;</span>
+              </div>
+              <div id="chart-cartel" class="chart-box" aria-label="Cartel takeover curve"></div>
+            </div>
+          </section>
+
+          <!-- TAB 4: CLI CI-Gate & MCP Server -->
+          <section id="panel-tooling" role="tabpanel" aria-labelledby="tab-tooling" tabindex="0" hidden="until-found">
+            <div class="panel-inner">
+              <div class="section-head">
+                <h2>Developer CLI &amp; CI/CD Subnet Consensus Gate</h2>
+                <span class="muted">Zero npm dependencies · Node.js 20+ · Connects directly to Finney Mainnet &amp; Testnet</span>
+              </div>
+
+              <pre class="code-block mono"><code># 1. Inspect live Bittensor Finney Mainnet health &amp; dTAO pools
+node cli/yumaforge.mjs status
+
+# 2. Audit any live subnet (fails CI with exit code 2 if score &lt; --min-score)
+node cli/yumaforge.mjs audit --netuid 1 --threshold 0.985 --min-score 60
+
+# 3. Run all 6 adversarial Yuma v2/v3 + Liquid Alpha stress tests
+node cli/yumaforge.mjs stress-test --kappa 0.5 --cartel-pct 35 --shock-pct 15
+
+# 4. Simulate a 20% Alpha unstake shock on live Subnet 8 reserves
+node cli/yumaforge.mjs dtao-shock --netuid 8 --shock-pct 20 --json</code></pre>
+
+              <div class="section-head section-gap">
+                <h2>6-Tool Model Context Protocol (MCP) Server for AI Agents</h2>
+                <span class="muted">Stdio JSON-RPC 2.0 (<code class="mono">mcp/yumaforge-mcp.mjs</code>)</span>
+              </div>
+
+              <pre class="code-block mono"><code>{
+  "mcpServers": {
+    "bittensor-yumaforge": {
+      "command": "node",
+      "args": ["./mcp/yumaforge-mcp.mjs"],
+      "env": {
+        "BITTENSOR_RPC_URL": "https://entrypoint-finney.opentensor.ai"
+      }
+    }
+  }
+}
+
+# Exposed MCP tools:
+# 1. yumaforge_finney_status         — Live block height, runtime version &amp; total TAO pools
+# 2. yumaforge_list_subnets          — Ranked live dTAO subnets by TAO reserve / price / emission
+# 3. yumaforge_audit_subnet          — Full Nakamoto, Gini, Yuma v3 replay &amp; collusion report
+# 4. yumaforge_detect_weight_copying — Pairwise cosine-similarity validator clustering
+# 5. yumaforge_simulate_dtao_shock   — Constant-product AMM price impact &amp; emission decay
+# 6. yumaforge_stress_test_suite     — 6 adversarial consensus &amp; economic attack scenarios</code></pre>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <span>YumaForge · Built for 2026 Bittensor Global Hackathon (Track 2: Developer Tools &amp; Infrastructure)</span>
+        <span class="mono" id="footer-snapshot">Finney RPC: entrypoint-finney.opentensor.ai</span>
+      </footer>
+    </div>
+
+    <script type="module" src="./app.js?v=0183ed89"></script>
+  </body>
+</html>

@@ -1,0 +1,1486 @@
+{
+  "schemaVersion": "1.0.0",
+  "capturedAtIso": "2026-12-21T10:01:32.384Z",
+  "rpcUrl": "https://entrypoint-finney.opentensor.ai",
+  "chainStatus": {
+    "rpcUrl": "https://entrypoint-finney.opentensor.ai",
+    "chain": "Bittensor",
+    "specName": "node-subtensor",
+    "specVersion": 600,
+    "blockNumber": 9770236,
+    "latencyMs": 1199
+  },
+  "networkTotals": {
+    "activeSubnets": 141,
+    "totalPoolTao": 1832492.18,
+    "totalMovingPriceSum": 1.079175
+  },
+  "topSubnets": [
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "symbol": "ش",
+      "tempo": 360,
+      "taoIn": 178910.45,
+      "alphaIn": 3417274.17,
+      "alphaOut": 3564355.18,
+      "spotPriceTao": 0.052355,
+      "movingPrice": 0.052784,
+      "taoInEmissionPerBlock": 0.006726,
+      "subnetVolumeTao": 5270023.86,
+      "ownerHotkey": "5CS3g6nVJM6ouns8n9buN9CzFf2C1YDHVcVGRcxoirKs2xbV",
+      "githubRepo": "https://github.com/chutesai/chutes"
+    },
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "symbol": "ת",
+      "tempo": 360,
+      "taoIn": 172443.89,
+      "alphaIn": 1820014.33,
+      "alphaOut": 4865307.09,
+      "spotPriceTao": 0.094749,
+      "movingPrice": 0.094644,
+      "taoInEmissionPerBlock": 0.01264,
+      "subnetVolumeTao": 3120888.64,
+      "ownerHotkey": "5FTVrwEpjvpNeKwczFtYjs62GHKKLHLCdqCThtj2unZouKg1",
+      "githubRepo": "https://github.com/Datura-ai/lium-io"
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "symbol": "δ",
+      "tempo": 360,
+      "taoIn": 133161.85,
+      "alphaIn": 2716926.85,
+      "alphaOut": 4282090.31,
+      "spotPriceTao": 0.049012,
+      "movingPrice": 0.049019,
+      "taoInEmissionPerBlock": 0.006283,
+      "subnetVolumeTao": 2600265.45,
+      "ownerHotkey": "5ERJLYPFSqWb7pv2NF64AnGjz5dL6DmJrsQ9WjiWy7ANrsJ8",
+      "githubRepo": "https://github.com/manifold-inc/targon"
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "symbol": "θ",
+      "tempo": 360,
+      "taoIn": 95982.6,
+      "alphaIn": 2509250.38,
+      "alphaOut": 4320886.82,
+      "spotPriceTao": 0.038252,
+      "movingPrice": 0.037402,
+      "taoInEmissionPerBlock": 0.005009,
+      "subnetVolumeTao": 1645286.16,
+      "ownerHotkey": "5F6tnxzAAxbhaWRmeUmB63JEM3VXBNSmqb3AwYJVDStQjw8y",
+      "githubRepo": "https://github.com/taoshidev/vanta-network"
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "symbol": "ⴷ",
+      "tempo": 360,
+      "taoIn": 73406.06,
+      "alphaIn": 1758895.42,
+      "alphaOut": 3246736.78,
+      "spotPriceTao": 0.041734,
+      "movingPrice": 0.041816,
+      "taoInEmissionPerBlock": 0.007117,
+      "subnetVolumeTao": 1716398.81,
+      "ownerHotkey": "5HmYnmUYT6qe3yFMg1Ad8WLLqDvnwtjYakXBpDvoRW1Qqzb8",
+      "githubRepo": "https://github.com/AffineFoundation/affine"
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "symbol": "γ",
+      "tempo": 360,
+      "taoIn": 64644.59,
+      "alphaIn": 3610640.11,
+      "alphaOut": 3193135.8,
+      "spotPriceTao": 0.017904,
+      "movingPrice": 0.017533,
+      "taoInEmissionPerBlock": 0.002352,
+      "subnetVolumeTao": 3652799.87,
+      "ownerHotkey": "5E6yHkmZmSpBT5aa2rNZcmeYa1y3N9jw1h7g53oNPzMUpnqG",
+      "githubRepo": "https://github.com/unarbos/teutonic"
+    },
+    {
+      "netuid": 44,
+      "name": "Score",
+      "symbol": "ף",
+      "tempo": 360,
+      "taoIn": 55213.89,
+      "alphaIn": 2374913.77,
+      "alphaOut": 4368790.83,
+      "spotPriceTao": 0.023249,
+      "movingPrice": 0.0233,
+      "taoInEmissionPerBlock": 0.003078,
+      "subnetVolumeTao": 2575610.1,
+      "ownerHotkey": "5FsREvyUXSZWYRqVyQLDdpYmZZPnkhZyW6HjooozKP1nQkwu",
+      "githubRepo": "https://github.com/score-technologies/turbovision"
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "symbol": "ι",
+      "tempo": 360,
+      "taoIn": 54735.85,
+      "alphaIn": 2240451.27,
+      "alphaOut": 4619913.99,
+      "spotPriceTao": 0.024431,
+      "movingPrice": 0.024679,
+      "taoInEmissionPerBlock": 0.003187,
+      "subnetVolumeTao": 1274141.55,
+      "ownerHotkey": "5FsbubeciqtB5Nik3umL2iD4fG8FcC9GbT9nHJfXMj4mJJZ9",
+      "githubRepo": "https://github.com/macrocosm-os/iota"
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "symbol": "ج",
+      "tempo": 360,
+      "taoIn": 47051.76,
+      "alphaIn": 3627047.64,
+      "alphaOut": 3159484.6,
+      "spotPriceTao": 0.012972,
+      "movingPrice": 0.012974,
+      "taoInEmissionPerBlock": 0.001708,
+      "subnetVolumeTao": 2894564.84,
+      "ownerHotkey": "5GU4Xkd3dCGTU3s8VLcHGc5wsD5M8XyxDca5yDQhYm1mVXFu",
+      "githubRepo": "https://github.com/gradients-ai/G.O.D"
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "symbol": "ب",
+      "tempo": 360,
+      "taoIn": 36107.05,
+      "alphaIn": 1325306.32,
+      "alphaOut": 5451941.31,
+      "spotPriceTao": 0.027244,
+      "movingPrice": 0.027385,
+      "taoInEmissionPerBlock": 0.003592,
+      "subnetVolumeTao": 2562284.83,
+      "ownerHotkey": "5DXSBCCKH5ENuyHFNaAvtaMfbhEEWpjSJB4rzc4mJfsc1uvJ",
+      "githubRepo": "https://github.com/hanlinai/engy"
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "symbol": "ظ",
+      "tempo": 360,
+      "taoIn": 35937.23,
+      "alphaIn": 2725393.24,
+      "alphaOut": 3820523.51,
+      "spotPriceTao": 0.013186,
+      "movingPrice": 0.013038,
+      "taoInEmissionPerBlock": 0.001791,
+      "subnetVolumeTao": 1770016.16,
+      "ownerHotkey": "5CBBYzuB3CSLXAjzUmMhukpMEh27cwwzbo23cVnNgdfiDYQE",
+      "githubRepo": "https://github.com/metanova-labs/nova/"
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "symbol": "י",
+      "tempo": 360,
+      "taoIn": 33548.68,
+      "alphaIn": 3229330.01,
+      "alphaOut": 3196249.1,
+      "spotPriceTao": 0.010389,
+      "movingPrice": 0.010379,
+      "taoInEmissionPerBlock": 0.001434,
+      "subnetVolumeTao": 681674.67,
+      "ownerHotkey": "5HjBSeeoz52CLfvDWDkzupqrYLHz1oToDPHjdmJjc4TF68LQ",
+      "githubRepo": "https://github.com/BitMind-AI/yugos"
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "symbol": "ε",
+      "tempo": 360,
+      "taoIn": 32597.78,
+      "alphaIn": 2846135.67,
+      "alphaOut": 3648900.37,
+      "spotPriceTao": 0.011453,
+      "movingPrice": 0.011466,
+      "taoInEmissionPerBlock": 0.001567,
+      "subnetVolumeTao": 999277.01,
+      "ownerHotkey": "5GZ2KuT2TtLbYTtsMcgAtazo6KQ4bc57ykZgyQv9oit3y7iq",
+      "githubRepo": "https://github.com/hone-subnet-org/hone-subnet"
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "symbol": "م",
+      "tempo": 360,
+      "taoIn": 32567.95,
+      "alphaIn": 2151410.9,
+      "alphaOut": 4202525.11,
+      "spotPriceTao": 0.015138,
+      "movingPrice": 0.015026,
+      "taoInEmissionPerBlock": 0.00211,
+      "subnetVolumeTao": 1780001.48,
+      "ownerHotkey": "5G1Qj93Fy22grpiGKq6BEvqqmS2HVRs3jaEdMhq9absQzs6g",
+      "githubRepo": "https://github.com/thenervelab/thebrain"
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "symbol": "t",
+      "tempo": 7200,
+      "taoIn": 27609.88,
+      "alphaIn": 3913813.53,
+      "alphaOut": 2841775.44,
+      "spotPriceTao": 0.007054,
+      "movingPrice": 0.007053,
+      "taoInEmissionPerBlock": 0.000933,
+      "subnetVolumeTao": 1715420.96,
+      "ownerHotkey": "5F74XGivtcYHShWybigRAuqFzdUqp4XxwK6G29rsfT6WNBDs",
+      "githubRepo": "https://github.com/taostat/blockmachine/"
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "symbol": "ز",
+      "tempo": 360,
+      "taoIn": 23000.88,
+      "alphaIn": 3835728.99,
+      "alphaOut": 2443999.23,
+      "spotPriceTao": 0.005996,
+      "movingPrice": 0.005999,
+      "taoInEmissionPerBlock": 0.000844,
+      "subnetVolumeTao": 4436641.38,
+      "ownerHotkey": "5EsNzkZ3DwDqCsYmSJDeGXX51dQJd5broUCH6dbDjvkTcicD",
+      "githubRepo": "https://github.com/ridgesai/ridges"
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "symbol": "ד",
+      "tempo": 360,
+      "taoIn": 22396.98,
+      "alphaIn": 1254094.86,
+      "alphaOut": 5616840.93,
+      "spotPriceTao": 0.017859,
+      "movingPrice": 0.017361,
+      "taoInEmissionPerBlock": 0.002327,
+      "subnetVolumeTao": 7212358.49,
+      "ownerHotkey": "5Evgh9QTXJLxYLusVy3tcY5S6Z3GgRSNDb9AzXUchX5dco3P",
+      "githubRepo": "https://github.com/taostat/gm-miner"
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "symbol": "λ",
+      "tempo": 360,
+      "taoIn": 21999.26,
+      "alphaIn": 2509199.76,
+      "alphaOut": 4139683.14,
+      "spotPriceTao": 0.008767,
+      "movingPrice": 0.008811,
+      "taoInEmissionPerBlock": 0.001175,
+      "subnetVolumeTao": 1129240.78,
+      "ownerHotkey": "5ECzcM7sixWNEeD6RbpeEHW1YcYMFejwHuvDBgQxVSjGyrMS",
+      "githubRepo": "https://github.com/trajectoryRL/trajectoryRL"
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "symbol": "מ",
+      "tempo": 360,
+      "taoIn": 20886.85,
+      "alphaIn": 2155705.49,
+      "alphaOut": 4627784.04,
+      "spotPriceTao": 0.009689,
+      "movingPrice": 0.009853,
+      "taoInEmissionPerBlock": 0.001276,
+      "subnetVolumeTao": 1267053.08,
+      "ownerHotkey": "5GP7c3fFazW9GXK8Up3qgu2DJBk8inu4aK9TZy3RuoSWVCMi",
+      "githubRepo": "https://github.com/kokoahdotcom/kokoah-subnet"
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "symbol": "ᚃ",
+      "tempo": 360,
+      "taoIn": 20855.57,
+      "alphaIn": 1643156.48,
+      "alphaOut": 4247102.87,
+      "spotPriceTao": 0.012692,
+      "movingPrice": 0.012676,
+      "taoInEmissionPerBlock": 0.001888,
+      "subnetVolumeTao": 1294505.76,
+      "ownerHotkey": "5DAoDtMxVqtMu2Nd5E7QhPEGXDMgrySvE1b3rRT5ARDhfNNK",
+      "githubRepo": "https://github.com/bitcast-network/bitcast"
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "symbol": "α",
+      "tempo": 99,
+      "taoIn": 19828.34,
+      "alphaIn": 4076199.81,
+      "alphaOut": 2540556.37,
+      "spotPriceTao": 0.004864,
+      "movingPrice": 0.004868,
+      "taoInEmissionPerBlock": 0.000655,
+      "subnetVolumeTao": 869391.86,
+      "ownerHotkey": "5HCFWvRqzSHWRPecN7q8J6c7aKQnrCZTMHstPv39xL1wgDHh",
+      "githubRepo": "https://github.com/macrocosm-os/apex"
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "symbol": "ρ",
+      "tempo": 360,
+      "taoIn": 19433.61,
+      "alphaIn": 3947519.83,
+      "alphaOut": 2817460.16,
+      "spotPriceTao": 0.004923,
+      "movingPrice": 0.004936,
+      "taoInEmissionPerBlock": 0.00065,
+      "subnetVolumeTao": 698437,
+      "ownerHotkey": "5E7eSeRr2aHzCV7SkY4a2Pi5NXHrU4anZz3phEQgn4HCen2B",
+      "githubRepo": "https://github.com/404-Repo/404-gen-subnet"
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "symbol": "ミ",
+      "tempo": 360,
+      "taoIn": 18861.95,
+      "alphaIn": 892356.7,
+      "alphaOut": 2045306.15,
+      "spotPriceTao": 0.021137,
+      "movingPrice": 0.021066,
+      "taoInEmissionPerBlock": 0.005484,
+      "subnetVolumeTao": 713627.5,
+      "ownerHotkey": "5E4WJ2tAZVDTRVvSFtR1jJqAX4CokgCt9JYmPzJMWDmUT3Ju",
+      "githubRepo": "https://github.com/minos-protocol/minos_subnet"
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "symbol": "ㄷ",
+      "tempo": 360,
+      "taoIn": 17935.9,
+      "alphaIn": 4038895.06,
+      "alphaOut": 2642671.28,
+      "spotPriceTao": 0.004441,
+      "movingPrice": 0.00444,
+      "taoInEmissionPerBlock": 0.000593,
+      "subnetVolumeTao": 2706656.16,
+      "ownerHotkey": "5FxbrVDh7brAup3eneqGtyaUsCjXvgm6s6t5ygaikpRmQhq7",
+      "githubRepo": "https://github.com/latent-to/cacheon"
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "symbol": "ا",
+      "tempo": 360,
+      "taoIn": 16519.29,
+      "alphaIn": 2987011.53,
+      "alphaOut": 3663518.65,
+      "spotPriceTao": 0.00553,
+      "movingPrice": 0.005529,
+      "taoInEmissionPerBlock": 0.000741,
+      "subnetVolumeTao": 772260.82,
+      "ownerHotkey": "5EgfUiH6A99dhihMzp7eMM8UDkvmFjCWgM5gnpBN8UgLrVuz",
+      "githubRepo": "https://github.com/tensorplex-labs/dojo"
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "symbol": "נ",
+      "tempo": 360,
+      "taoIn": 15578.63,
+      "alphaIn": 2197768.79,
+      "alphaOut": 4320137.06,
+      "spotPriceTao": 0.007088,
+      "movingPrice": 0.007032,
+      "taoInEmissionPerBlock": 0.000961,
+      "subnetVolumeTao": 1879094.75,
+      "ownerHotkey": "5FCSevLkofmKZRixMawp6jyyjBty1AeSCLa7N5Fv892DYkXX",
+      "githubRepo": "https://github.com/corvxai/almanac"
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "symbol": "ν",
+      "tempo": 360,
+      "taoIn": 15319.49,
+      "alphaIn": 4612356.21,
+      "alphaOut": 2104847.19,
+      "spotPriceTao": 0.003321,
+      "movingPrice": 0.003324,
+      "taoInEmissionPerBlock": 0.000322,
+      "subnetVolumeTao": 986208.96,
+      "ownerHotkey": "5HBswBt1A9Ahx6U76abXXGd7VmabmCNBGhSK2vrP71GSxtgZ",
+      "githubRepo": "https://github.com/macrocosm-os/data-universe"
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "symbol": "ק",
+      "tempo": 360,
+      "taoIn": 15182.35,
+      "alphaIn": 1936271.1,
+      "alphaOut": 4676034.44,
+      "spotPriceTao": 0.007841,
+      "movingPrice": 0.007835,
+      "taoInEmissionPerBlock": 0.001056,
+      "subnetVolumeTao": 752477.18,
+      "ownerHotkey": "5D2Qc9ud7vTJrPzk8mT1ruY8oV8UaDP3ttepD7zVNNi943ch",
+      "githubRepo": "https://github.com/qbittensor-labs/quantum-compute"
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "symbol": "ᚠ",
+      "tempo": 360,
+      "taoIn": 15052.41,
+      "alphaIn": 3516849.08,
+      "alphaOut": 2630484.58,
+      "spotPriceTao": 0.00428,
+      "movingPrice": 0.004282,
+      "taoInEmissionPerBlock": 0.000614,
+      "subnetVolumeTao": 996121.19,
+      "ownerHotkey": "5H47sFL6bGi3xPLzKpHxFqjBnmRZkQh4gk5jzkCeNXn4wdDa",
+      "githubRepo": "https://github.com/reliquadotai/reliquary"
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "symbol": "ω",
+      "tempo": 360,
+      "taoIn": 13997.59,
+      "alphaIn": 1428549.73,
+      "alphaOut": 5209693.36,
+      "spotPriceTao": 0.009798,
+      "movingPrice": 0.009787,
+      "taoInEmissionPerBlock": 0.001315,
+      "subnetVolumeTao": 1890863.95,
+      "ownerHotkey": "5ELAvsvXL9kU9CMzkFcRiqFjw3QGVgA7MrvEfcHsicv5WvWX",
+      "githubRepo": "https://github.com/misscomputer/mscomputer-miner"
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "symbol": "Ѐ",
+      "tempo": 360,
+      "taoIn": 12529.51,
+      "alphaIn": 539556.02,
+      "alphaOut": 3802313.67,
+      "spotPriceTao": 0.023222,
+      "movingPrice": 0.022967,
+      "taoInEmissionPerBlock": 0.00445,
+      "subnetVolumeTao": 780808.24,
+      "ownerHotkey": "5CwckYmAV3fET8V9KTKfqds6BnRGACAgofECQqdYfa2Q9rvp",
+      "githubRepo": ""
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "symbol": "μ",
+      "tempo": 360,
+      "taoIn": 12119.52,
+      "alphaIn": 2723228.02,
+      "alphaOut": 4184045.36,
+      "spotPriceTao": 0.00445,
+      "movingPrice": 0.004454,
+      "taoInEmissionPerBlock": 0.000577,
+      "subnetVolumeTao": 440258.65,
+      "ownerHotkey": "5ELzhHvgUqmnAYs74vFWjMMehXNeHkRtkreAa3g8QQS96PCp",
+      "githubRepo": "https://github.com/backend-developers-ltd/ComputeHorde/"
+    }
+  ],
+  "featuredAudits": {
+    "1": {
+      "netuid": 1,
+      "subnetName": "Apex",
+      "symbol": "α",
+      "healthScore": 50,
+      "grade": "D",
+      "counts": {
+        "totalUids": 256,
+        "activeUids": 9,
+        "validators": 11,
+        "validatorsWithWeights": 9,
+        "miners": 245
+      },
+      "decentralization": {
+        "totalValidatorStake": 558978.596355298,
+        "nakamoto51": 1,
+        "stakeGini": 0.827651823338808,
+        "incentiveGini": 0.9897932436408379,
+        "dividendGini": 0.8317649784481264
+      },
+      "weightCopying": {
+        "threshold": 0.985,
+        "minNonZeroWeights": 5,
+        "excludedBurnUids": [
+          248
+        ],
+        "totalPermittedValidators": 11,
+        "evaluatedValidators": 3,
+        "flaggedPairsCount": 3,
+        "flaggedValidatorsCount": 3,
+        "flaggedStakeSharePct": 1.377731976223817,
+        "clusters": [
+          {
+            "memberUids": [
+              26,
+              30,
+              52
+            ],
+            "size": 3,
+            "combinedStake": 7701.226862234,
+            "stakeSharePct": 1.377731976223817
+          }
+        ],
+        "topPairs": [
+          {
+            "uidA": 30,
+            "uidB": 52,
+            "hotkeyA": "5EFPftBRyABQfdZNFRjFZkxBuvHU1kDXSsrBbTV3YYybWSL1",
+            "hotkeyB": "5D1saVvssckE1XoPwPzdHrqYZtvBJ3vESsrPNxZ4zAxbKGs1",
+            "stakeA": 0.406663444,
+            "stakeB": 5519.253019849,
+            "cosine": 0.9999999947837003,
+            "blockLag": 3,
+            "likelyLeaderUid": 30,
+            "sharedTargets": 6
+          },
+          {
+            "uidA": 26,
+            "uidB": 52,
+            "hotkeyA": "5Ev5mQXPh6Ch22MmTQMTrZjj7a1atSSE5i8z8USZAW8Pnh9s",
+            "hotkeyB": "5D1saVvssckE1XoPwPzdHrqYZtvBJ3vESsrPNxZ4zAxbKGs1",
+            "stakeA": 2181.567178941,
+            "stakeB": 5519.253019849,
+            "cosine": 0.9995836559883251,
+            "blockLag": 81,
+            "likelyLeaderUid": 52,
+            "sharedTargets": 6
+          },
+          {
+            "uidA": 26,
+            "uidB": 30,
+            "hotkeyA": "5Ev5mQXPh6Ch22MmTQMTrZjj7a1atSSE5i8z8USZAW8Pnh9s",
+            "hotkeyB": "5EFPftBRyABQfdZNFRjFZkxBuvHU1kDXSsrBbTV3YYybWSL1",
+            "stakeA": 2181.567178941,
+            "stakeB": 0.406663444,
+            "cosine": 0.9995823687889023,
+            "blockLag": 84,
+            "likelyLeaderUid": 30,
+            "sharedTargets": 6
+          }
+        ]
+      },
+      "yumaParity": {
+        "detectedMode": "Yuma v2",
+        "liveIncentiveCorrelation": 0.9999997391117359,
+        "liveDividendCorrelation": 0.9995121682956081,
+        "incentiveMae": 0.00000291069382185019
+      },
+      "dtaoPool": {
+        "taoIn": 19828.335719257,
+        "alphaIn": 4076199.809995938,
+        "alphaOut": 2540556.366365,
+        "spotPriceTao": 0.00486441701671066,
+        "movingPrice": 0.004868202842772007,
+        "taoEmissionPerBlock": 0.00065476,
+        "tenPctUnstakeImpactPct": -11.389763527254196
+      },
+      "findings": [
+        {
+          "severity": "HIGH",
+          "code": "LOW_NAKAMOTO",
+          "message": "Nakamoto coefficient (51% kappa takeover) is only 1 validator(s) — vulnerable to consensus capture."
+        },
+        {
+          "severity": "MEDIUM",
+          "code": "WEIGHT_SIMILARITY_WATCH",
+          "message": "3 validator pair(s) share cosine >= 0.985 weights (1.4% stake)."
+        },
+        {
+          "severity": "MEDIUM",
+          "code": "HIGH_INCENTIVE_CONCENTRATION",
+          "message": "Miner incentive Gini is 0.990 — verify top miners aren't exploiting scoring loopholes."
+        }
+      ]
+    },
+    "4": {
+      "netuid": 4,
+      "subnetName": "Targon",
+      "symbol": "δ",
+      "healthScore": 48,
+      "grade": "D",
+      "counts": {
+        "totalUids": 256,
+        "activeUids": 9,
+        "validators": 15,
+        "validatorsWithWeights": 10,
+        "miners": 241
+      },
+      "decentralization": {
+        "totalValidatorStake": 1694164.9389508383,
+        "nakamoto51": 1,
+        "stakeGini": 0.8459548025337923,
+        "incentiveGini": 0.995850622406639,
+        "dividendGini": 0.8057093443206673
+      },
+      "weightCopying": {
+        "threshold": 0.985,
+        "minNonZeroWeights": 5,
+        "excludedBurnUids": [
+          156
+        ],
+        "totalPermittedValidators": 15,
+        "evaluatedValidators": 0,
+        "flaggedPairsCount": 0,
+        "flaggedValidatorsCount": 0,
+        "flaggedStakeSharePct": 0,
+        "clusters": [],
+        "topPairs": []
+      },
+      "yumaParity": {
+        "detectedMode": "Yuma v2",
+        "liveIncentiveCorrelation": 0.9999999803451189,
+        "liveDividendCorrelation": 0.9947066336343995,
+        "incentiveMae": 0.0000012535694465671649
+      },
+      "dtaoPool": {
+        "taoIn": 133161.84868947,
+        "alphaIn": 2716926.847644171,
+        "alphaOut": 4282090.314413779,
+        "spotPriceTao": 0.04901193744135354,
+        "movingPrice": 0.049019417725503445,
+        "taoEmissionPerBlock": 0.006282984,
+        "tenPctUnstakeImpactPct": -25.37625081501535
+      },
+      "findings": [
+        {
+          "severity": "HIGH",
+          "code": "LOW_NAKAMOTO",
+          "message": "Nakamoto coefficient (51% kappa takeover) is only 1 validator(s) — vulnerable to consensus capture."
+        },
+        {
+          "severity": "MEDIUM",
+          "code": "HIGH_INCENTIVE_CONCENTRATION",
+          "message": "Miner incentive Gini is 0.996 — verify top miners aren't exploiting scoring loopholes."
+        },
+        {
+          "severity": "MEDIUM",
+          "code": "THIN_DTAO_LIQUIDITY",
+          "message": "10% Alpha unstake causes -25.4% spot price shock (133161.8 TAO pool reserve)."
+        }
+      ]
+    },
+    "8": {
+      "netuid": 8,
+      "subnetName": "Vanta",
+      "symbol": "θ",
+      "healthScore": 24,
+      "grade": "F",
+      "counts": {
+        "totalUids": 256,
+        "activeUids": 13,
+        "validators": 15,
+        "validatorsWithWeights": 13,
+        "miners": 241
+      },
+      "decentralization": {
+        "totalValidatorStake": 2143765.0932857418,
+        "nakamoto51": 1,
+        "stakeGini": 0.8858470726109494,
+        "incentiveGini": 0.9507607192254497,
+        "dividendGini": 0.7964616175026833
+      },
+      "weightCopying": {
+        "threshold": 0.985,
+        "minNonZeroWeights": 5,
+        "excludedBurnUids": [
+          117
+        ],
+        "totalPermittedValidators": 15,
+        "evaluatedValidators": 12,
+        "flaggedPairsCount": 66,
+        "flaggedValidatorsCount": 12,
+        "flaggedStakeSharePct": 98.24472794661446,
+        "clusters": [
+          {
+            "memberUids": [
+              1,
+              9,
+              12,
+              27,
+              31,
+              96,
+              111,
+              114,
+              143,
+              148,
+              168,
+              222
+            ],
+            "size": 12,
+            "combinedStake": 2106136.1837130627,
+            "stakeSharePct": 98.24472794661446
+          }
+        ],
+        "topPairs": [
+          {
+            "uidA": 1,
+            "uidB": 31,
+            "hotkeyA": "5FeNwZ5oAqcJMitNqGx71vxGRWJhsdTqxFGVwPRfg8h2UZmo",
+            "hotkeyB": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "stakeA": 1795913.263504813,
+            "stakeB": 209899.567876675,
+            "cosine": 1,
+            "blockLag": 2899,
+            "likelyLeaderUid": 1,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 1,
+            "uidB": 114,
+            "hotkeyA": "5FeNwZ5oAqcJMitNqGx71vxGRWJhsdTqxFGVwPRfg8h2UZmo",
+            "hotkeyB": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
+            "stakeA": 1795913.263504813,
+            "stakeB": 48255.022313741,
+            "cosine": 1,
+            "blockLag": 2774,
+            "likelyLeaderUid": 1,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 1,
+            "uidB": 9,
+            "hotkeyA": "5FeNwZ5oAqcJMitNqGx71vxGRWJhsdTqxFGVwPRfg8h2UZmo",
+            "hotkeyB": "5DWnV8Z4E75DRK5JYzkW1GZW3KQjZLxM76EQSbb2WkwTBVMg",
+            "stakeA": 1795913.263504813,
+            "stakeB": 10362.362292521,
+            "cosine": 1,
+            "blockLag": 22,
+            "likelyLeaderUid": 9,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 1,
+            "uidB": 27,
+            "hotkeyA": "5FeNwZ5oAqcJMitNqGx71vxGRWJhsdTqxFGVwPRfg8h2UZmo",
+            "hotkeyB": "5ERpqqkLYMZ3oRWbpnZKvhPNTc2XbB99XcgXEKKHHGxoFvcT",
+            "stakeA": 1795913.263504813,
+            "stakeB": 8420.22128442,
+            "cosine": 1,
+            "blockLag": 2683,
+            "likelyLeaderUid": 1,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 1,
+            "uidB": 148,
+            "hotkeyA": "5FeNwZ5oAqcJMitNqGx71vxGRWJhsdTqxFGVwPRfg8h2UZmo",
+            "hotkeyB": "5EhY3b6yE4kNusQQ3tmYHDHYtDUjuxks4QaFmFs3rqQahD2m",
+            "stakeA": 1795913.263504813,
+            "stakeB": 6201.214043614,
+            "cosine": 1,
+            "blockLag": 29,
+            "likelyLeaderUid": 148,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 1,
+            "uidB": 168,
+            "hotkeyA": "5FeNwZ5oAqcJMitNqGx71vxGRWJhsdTqxFGVwPRfg8h2UZmo",
+            "hotkeyB": "5H5tj7YLbid82j3KaevTnZq4KpPdNUM7gpJLc8ttYd61aTGY",
+            "stakeA": 1795913.263504813,
+            "stakeB": 1711.669001779,
+            "cosine": 1,
+            "blockLag": 2947,
+            "likelyLeaderUid": 1,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 1,
+            "uidB": 111,
+            "hotkeyA": "5FeNwZ5oAqcJMitNqGx71vxGRWJhsdTqxFGVwPRfg8h2UZmo",
+            "hotkeyB": "5FLoWCDovMPeH3Gv4syQSZ8TuKcMv6N27g8diDU8zJSeRv8m",
+            "stakeA": 1795913.263504813,
+            "stakeB": 0.137067871,
+            "cosine": 1,
+            "blockLag": 2899,
+            "likelyLeaderUid": 1,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 1,
+            "uidB": 96,
+            "hotkeyA": "5FeNwZ5oAqcJMitNqGx71vxGRWJhsdTqxFGVwPRfg8h2UZmo",
+            "hotkeyB": "5F7cTN5ywfp7gj4hnSBRVjQcQyCdkPoDq7UuRgmg4X37LKo8",
+            "stakeA": 1795913.263504813,
+            "stakeB": 0.107756876,
+            "cosine": 1,
+            "blockLag": 2904,
+            "likelyLeaderUid": 1,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 31,
+            "uidB": 114,
+            "hotkeyA": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "hotkeyB": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
+            "stakeA": 209899.567876675,
+            "stakeB": 48255.022313741,
+            "cosine": 1,
+            "blockLag": 125,
+            "likelyLeaderUid": 114,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 9,
+            "uidB": 31,
+            "hotkeyA": "5DWnV8Z4E75DRK5JYzkW1GZW3KQjZLxM76EQSbb2WkwTBVMg",
+            "hotkeyB": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "stakeA": 10362.362292521,
+            "stakeB": 209899.567876675,
+            "cosine": 1,
+            "blockLag": 2921,
+            "likelyLeaderUid": 9,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 27,
+            "uidB": 31,
+            "hotkeyA": "5ERpqqkLYMZ3oRWbpnZKvhPNTc2XbB99XcgXEKKHHGxoFvcT",
+            "hotkeyB": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "stakeA": 8420.22128442,
+            "stakeB": 209899.567876675,
+            "cosine": 1,
+            "blockLag": 216,
+            "likelyLeaderUid": 27,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 31,
+            "uidB": 148,
+            "hotkeyA": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "hotkeyB": "5EhY3b6yE4kNusQQ3tmYHDHYtDUjuxks4QaFmFs3rqQahD2m",
+            "stakeA": 209899.567876675,
+            "stakeB": 6201.214043614,
+            "cosine": 1,
+            "blockLag": 2928,
+            "likelyLeaderUid": 148,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 31,
+            "uidB": 168,
+            "hotkeyA": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "hotkeyB": "5H5tj7YLbid82j3KaevTnZq4KpPdNUM7gpJLc8ttYd61aTGY",
+            "stakeA": 209899.567876675,
+            "stakeB": 1711.669001779,
+            "cosine": 1,
+            "blockLag": 48,
+            "likelyLeaderUid": 31,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 31,
+            "uidB": 111,
+            "hotkeyA": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "hotkeyB": "5FLoWCDovMPeH3Gv4syQSZ8TuKcMv6N27g8diDU8zJSeRv8m",
+            "stakeA": 209899.567876675,
+            "stakeB": 0.137067871,
+            "cosine": 1,
+            "blockLag": 0,
+            "likelyLeaderUid": 31,
+            "sharedTargets": 98
+          },
+          {
+            "uidA": 31,
+            "uidB": 96,
+            "hotkeyA": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "hotkeyB": "5F7cTN5ywfp7gj4hnSBRVjQcQyCdkPoDq7UuRgmg4X37LKo8",
+            "stakeA": 209899.567876675,
+            "stakeB": 0.107756876,
+            "cosine": 1,
+            "blockLag": 5,
+            "likelyLeaderUid": 31,
+            "sharedTargets": 98
+          }
+        ]
+      },
+      "yumaParity": {
+        "detectedMode": "Yuma v2",
+        "liveIncentiveCorrelation": 0.999999920968489,
+        "liveDividendCorrelation": 0.9955278601356433,
+        "incentiveMae": 0.000012352278689873609
+      },
+      "dtaoPool": {
+        "taoIn": 95982.597655622,
+        "alphaIn": 2509250.380851362,
+        "alphaOut": 4320886.821737589,
+        "spotPriceTao": 0.03825150267509619,
+        "movingPrice": 0.03740188502706587,
+        "taoEmissionPerBlock": 0.00500894,
+        "tenPctUnstakeImpactPct": -27.222385526239606
+      },
+      "findings": [
+        {
+          "severity": "HIGH",
+          "code": "LOW_NAKAMOTO",
+          "message": "Nakamoto coefficient (51% kappa takeover) is only 1 validator(s) — vulnerable to consensus capture."
+        },
+        {
+          "severity": "HIGH",
+          "code": "WEIGHT_COPYING_CLUSTER",
+          "message": "12 validators (98.2% stake) exhibit cosine >= 0.985 weight similarity; enable Commit-Reveal v3 & Liquid Alpha."
+        },
+        {
+          "severity": "MEDIUM",
+          "code": "HIGH_INCENTIVE_CONCENTRATION",
+          "message": "Miner incentive Gini is 0.951 — verify top miners aren't exploiting scoring loopholes."
+        },
+        {
+          "severity": "MEDIUM",
+          "code": "THIN_DTAO_LIQUIDITY",
+          "message": "10% Alpha unstake causes -27.2% spot price shock (95982.6 TAO pool reserve)."
+        }
+      ]
+    },
+    "19": {
+      "netuid": 19,
+      "subnetName": "blockmachine",
+      "symbol": "t",
+      "healthScore": 36,
+      "grade": "F",
+      "counts": {
+        "totalUids": 256,
+        "activeUids": 8,
+        "validators": 12,
+        "validatorsWithWeights": 9,
+        "miners": 244
+      },
+      "decentralization": {
+        "totalValidatorStake": 636331.319895607,
+        "nakamoto51": 1,
+        "stakeGini": 0.8054748540693035,
+        "incentiveGini": 0.963511335342845,
+        "dividendGini": 0.7051331939590931
+      },
+      "weightCopying": {
+        "threshold": 0.985,
+        "minNonZeroWeights": 5,
+        "excludedBurnUids": [],
+        "totalPermittedValidators": 12,
+        "evaluatedValidators": 8,
+        "flaggedPairsCount": 28,
+        "flaggedValidatorsCount": 8,
+        "flaggedStakeSharePct": 91.79712120587367,
+        "clusters": [
+          {
+            "memberUids": [
+              20,
+              61,
+              67,
+              103,
+              124,
+              202,
+              221,
+              241
+            ],
+            "size": 8,
+            "combinedStake": 584133.832995506,
+            "stakeSharePct": 91.79712120587367
+          }
+        ],
+        "topPairs": [
+          {
+            "uidA": 61,
+            "uidB": 103,
+            "hotkeyA": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "hotkeyB": "5F74XGivtcYHShWybigRAuqFzdUqp4XxwK6G29rsfT6WNBDs",
+            "stakeA": 368017.889997664,
+            "stakeB": 188991.431600508,
+            "cosine": 1.0000000000000002,
+            "blockLag": 3163,
+            "likelyLeaderUid": 103,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 61,
+            "uidB": 221,
+            "hotkeyA": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "hotkeyB": "5DCQd5vksHiBbShG5h8Y7NX3VebyHRGQGedX1Tmn8oFhDs19",
+            "stakeA": 368017.889997664,
+            "stakeB": 18984.789626093,
+            "cosine": 1.0000000000000002,
+            "blockLag": 3163,
+            "likelyLeaderUid": 221,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 61,
+            "uidB": 241,
+            "hotkeyA": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "hotkeyB": "5HVsPRz6ituYFaY6WkdMNK9pWr6yJW2LYcJU6LqLBBt1PtNf",
+            "stakeA": 368017.889997664,
+            "stakeB": 5766.218607751,
+            "cosine": 1.0000000000000002,
+            "blockLag": 3162,
+            "likelyLeaderUid": 241,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 61,
+            "uidB": 67,
+            "hotkeyA": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "hotkeyB": "5Dz3MTka6fqZoVBn4WAMC5rJsxAe5w13vUbeRzN4TtxKyVPR",
+            "stakeA": 368017.889997664,
+            "stakeB": 2372.350406126,
+            "cosine": 1.0000000000000002,
+            "blockLag": 423,
+            "likelyLeaderUid": 61,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 61,
+            "uidB": 124,
+            "hotkeyA": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "hotkeyB": "5HQLnZYKgqyV6L9QnVpaPkbjxGvPsxSBPAiTQG1D6pmWSL19",
+            "stakeA": 368017.889997664,
+            "stakeB": 0.386237973,
+            "cosine": 1.0000000000000002,
+            "blockLag": 499,
+            "likelyLeaderUid": 61,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 61,
+            "uidB": 202,
+            "hotkeyA": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "hotkeyB": "5GC9Tcq3GH7KS6ZTf9mTepoezMWQLa5DR5ofnDXPTKoHcGaP",
+            "stakeA": 368017.889997664,
+            "stakeB": 0.380013973,
+            "cosine": 1.0000000000000002,
+            "blockLag": 3163,
+            "likelyLeaderUid": 202,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 103,
+            "uidB": 221,
+            "hotkeyA": "5F74XGivtcYHShWybigRAuqFzdUqp4XxwK6G29rsfT6WNBDs",
+            "hotkeyB": "5DCQd5vksHiBbShG5h8Y7NX3VebyHRGQGedX1Tmn8oFhDs19",
+            "stakeA": 188991.431600508,
+            "stakeB": 18984.789626093,
+            "cosine": 1.0000000000000002,
+            "blockLag": 0,
+            "likelyLeaderUid": 103,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 103,
+            "uidB": 241,
+            "hotkeyA": "5F74XGivtcYHShWybigRAuqFzdUqp4XxwK6G29rsfT6WNBDs",
+            "hotkeyB": "5HVsPRz6ituYFaY6WkdMNK9pWr6yJW2LYcJU6LqLBBt1PtNf",
+            "stakeA": 188991.431600508,
+            "stakeB": 5766.218607751,
+            "cosine": 1.0000000000000002,
+            "blockLag": 1,
+            "likelyLeaderUid": 103,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 67,
+            "uidB": 103,
+            "hotkeyA": "5Dz3MTka6fqZoVBn4WAMC5rJsxAe5w13vUbeRzN4TtxKyVPR",
+            "hotkeyB": "5F74XGivtcYHShWybigRAuqFzdUqp4XxwK6G29rsfT6WNBDs",
+            "stakeA": 2372.350406126,
+            "stakeB": 188991.431600508,
+            "cosine": 1.0000000000000002,
+            "blockLag": 3586,
+            "likelyLeaderUid": 103,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 103,
+            "uidB": 124,
+            "hotkeyA": "5F74XGivtcYHShWybigRAuqFzdUqp4XxwK6G29rsfT6WNBDs",
+            "hotkeyB": "5HQLnZYKgqyV6L9QnVpaPkbjxGvPsxSBPAiTQG1D6pmWSL19",
+            "stakeA": 188991.431600508,
+            "stakeB": 0.386237973,
+            "cosine": 1.0000000000000002,
+            "blockLag": 3662,
+            "likelyLeaderUid": 103,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 103,
+            "uidB": 202,
+            "hotkeyA": "5F74XGivtcYHShWybigRAuqFzdUqp4XxwK6G29rsfT6WNBDs",
+            "hotkeyB": "5GC9Tcq3GH7KS6ZTf9mTepoezMWQLa5DR5ofnDXPTKoHcGaP",
+            "stakeA": 188991.431600508,
+            "stakeB": 0.380013973,
+            "cosine": 1.0000000000000002,
+            "blockLag": 0,
+            "likelyLeaderUid": 103,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 221,
+            "uidB": 241,
+            "hotkeyA": "5DCQd5vksHiBbShG5h8Y7NX3VebyHRGQGedX1Tmn8oFhDs19",
+            "hotkeyB": "5HVsPRz6ituYFaY6WkdMNK9pWr6yJW2LYcJU6LqLBBt1PtNf",
+            "stakeA": 18984.789626093,
+            "stakeB": 5766.218607751,
+            "cosine": 1.0000000000000002,
+            "blockLag": 1,
+            "likelyLeaderUid": 221,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 67,
+            "uidB": 221,
+            "hotkeyA": "5Dz3MTka6fqZoVBn4WAMC5rJsxAe5w13vUbeRzN4TtxKyVPR",
+            "hotkeyB": "5DCQd5vksHiBbShG5h8Y7NX3VebyHRGQGedX1Tmn8oFhDs19",
+            "stakeA": 2372.350406126,
+            "stakeB": 18984.789626093,
+            "cosine": 1.0000000000000002,
+            "blockLag": 3586,
+            "likelyLeaderUid": 221,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 124,
+            "uidB": 221,
+            "hotkeyA": "5HQLnZYKgqyV6L9QnVpaPkbjxGvPsxSBPAiTQG1D6pmWSL19",
+            "hotkeyB": "5DCQd5vksHiBbShG5h8Y7NX3VebyHRGQGedX1Tmn8oFhDs19",
+            "stakeA": 0.386237973,
+            "stakeB": 18984.789626093,
+            "cosine": 1.0000000000000002,
+            "blockLag": 3662,
+            "likelyLeaderUid": 221,
+            "sharedTargets": 29
+          },
+          {
+            "uidA": 202,
+            "uidB": 221,
+            "hotkeyA": "5GC9Tcq3GH7KS6ZTf9mTepoezMWQLa5DR5ofnDXPTKoHcGaP",
+            "hotkeyB": "5DCQd5vksHiBbShG5h8Y7NX3VebyHRGQGedX1Tmn8oFhDs19",
+            "stakeA": 0.380013973,
+            "stakeB": 18984.789626093,
+            "cosine": 1.0000000000000002,
+            "blockLag": 0,
+            "likelyLeaderUid": 202,
+            "sharedTargets": 29
+          }
+        ]
+      },
+      "yumaParity": {
+        "detectedMode": "Yuma v2",
+        "liveIncentiveCorrelation": 0.9928637737251821,
+        "liveDividendCorrelation": 0.9480944344409713,
+        "incentiveMae": 0.0004132950147100326
+      },
+      "dtaoPool": {
+        "taoIn": 27609.882138131,
+        "alphaIn": 3913813.52522869,
+        "alphaOut": 2841775.436944892,
+        "spotPriceTao": 0.007054470520926955,
+        "movingPrice": 0.007052885368466377,
+        "taoEmissionPerBlock": 0.000932608,
+        "tenPctUnstakeImpactPct": -13.080496105800666
+      },
+      "findings": [
+        {
+          "severity": "HIGH",
+          "code": "LOW_NAKAMOTO",
+          "message": "Nakamoto coefficient (51% kappa takeover) is only 1 validator(s) — vulnerable to consensus capture."
+        },
+        {
+          "severity": "HIGH",
+          "code": "WEIGHT_COPYING_CLUSTER",
+          "message": "8 validators (91.8% stake) exhibit cosine >= 0.985 weight similarity; enable Commit-Reveal v3 & Liquid Alpha."
+        },
+        {
+          "severity": "MEDIUM",
+          "code": "HIGH_INCENTIVE_CONCENTRATION",
+          "message": "Miner incentive Gini is 0.964 — verify top miners aren't exploiting scoring loopholes."
+        }
+      ]
+    },
+    "64": {
+      "netuid": 64,
+      "subnetName": "Chutes",
+      "symbol": "ش",
+      "healthScore": 36,
+      "grade": "F",
+      "counts": {
+        "totalUids": 256,
+        "activeUids": 13,
+        "validators": 22,
+        "validatorsWithWeights": 13,
+        "miners": 234
+      },
+      "decentralization": {
+        "totalValidatorStake": 1471867.682781537,
+        "nakamoto51": 1,
+        "stakeGini": 0.8674816401881592,
+        "incentiveGini": 0.9843159328682262,
+        "dividendGini": 0.806053253313245
+      },
+      "weightCopying": {
+        "threshold": 0.985,
+        "minNonZeroWeights": 5,
+        "excludedBurnUids": [],
+        "totalPermittedValidators": 22,
+        "evaluatedValidators": 13,
+        "flaggedPairsCount": 78,
+        "flaggedValidatorsCount": 13,
+        "flaggedStakeSharePct": 98.5753137613452,
+        "clusters": [
+          {
+            "memberUids": [
+              1,
+              6,
+              46,
+              59,
+              61,
+              71,
+              84,
+              147,
+              158,
+              220,
+              225,
+              234,
+              252
+            ],
+            "size": 13,
+            "combinedStake": 1450898.1864537413,
+            "stakeSharePct": 98.5753137613452
+          }
+        ],
+        "topPairs": [
+          {
+            "uidA": 59,
+            "uidB": 252,
+            "hotkeyA": "5CS3g6nVJM6ouns8n9buN9CzFf2C1YDHVcVGRcxoirKs2xbV",
+            "hotkeyB": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "stakeA": 790026.060632684,
+            "stakeB": 250587.782604897,
+            "cosine": 0.9999999999999999,
+            "blockLag": 133,
+            "likelyLeaderUid": 59,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 59,
+            "uidB": 234,
+            "hotkeyA": "5CS3g6nVJM6ouns8n9buN9CzFf2C1YDHVcVGRcxoirKs2xbV",
+            "hotkeyB": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
+            "stakeA": 790026.060632684,
+            "stakeB": 13739.235114678,
+            "cosine": 0.9999999999999999,
+            "blockLag": 143,
+            "likelyLeaderUid": 59,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 59,
+            "uidB": 61,
+            "hotkeyA": "5CS3g6nVJM6ouns8n9buN9CzFf2C1YDHVcVGRcxoirKs2xbV",
+            "hotkeyB": "5GRbxcRk3x7DqTsyi9ucGVsF43hrSLM7CXmiSWjr7UeKCdXc",
+            "stakeA": 790026.060632684,
+            "stakeB": 1461.92140921,
+            "cosine": 0.9999999999999999,
+            "blockLag": 139,
+            "likelyLeaderUid": 59,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 59,
+            "uidB": 220,
+            "hotkeyA": "5CS3g6nVJM6ouns8n9buN9CzFf2C1YDHVcVGRcxoirKs2xbV",
+            "hotkeyB": "5GbxGHN38nvhzNyLd5eSinCniQjshEvpuhQVjantdgTfiEhN",
+            "stakeA": 790026.060632684,
+            "stakeB": 1.528625807,
+            "cosine": 0.9999999999999999,
+            "blockLag": 144,
+            "likelyLeaderUid": 59,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 6,
+            "uidB": 59,
+            "hotkeyA": "5FLoWCDovMPeH3Gv4syQSZ8TuKcMv6N27g8diDU8zJSeRv8m",
+            "hotkeyB": "5CS3g6nVJM6ouns8n9buN9CzFf2C1YDHVcVGRcxoirKs2xbV",
+            "stakeA": 1.348501811,
+            "stakeB": 790026.060632684,
+            "cosine": 0.9999999999999999,
+            "blockLag": 139,
+            "likelyLeaderUid": 59,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 59,
+            "uidB": 158,
+            "hotkeyA": "5CS3g6nVJM6ouns8n9buN9CzFf2C1YDHVcVGRcxoirKs2xbV",
+            "hotkeyB": "5DqctMkKx7dQqYojkjvJhCxY8tqkEfWtJCJu3bd3K39VUiQB",
+            "stakeA": 790026.060632684,
+            "stakeB": 0.168516156,
+            "cosine": 0.9999999999999999,
+            "blockLag": 134,
+            "likelyLeaderUid": 59,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 234,
+            "uidB": 252,
+            "hotkeyA": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
+            "hotkeyB": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "stakeA": 13739.235114678,
+            "stakeB": 250587.782604897,
+            "cosine": 0.9999999999999999,
+            "blockLag": 10,
+            "likelyLeaderUid": 252,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 61,
+            "uidB": 252,
+            "hotkeyA": "5GRbxcRk3x7DqTsyi9ucGVsF43hrSLM7CXmiSWjr7UeKCdXc",
+            "hotkeyB": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "stakeA": 1461.92140921,
+            "stakeB": 250587.782604897,
+            "cosine": 0.9999999999999999,
+            "blockLag": 6,
+            "likelyLeaderUid": 252,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 220,
+            "uidB": 252,
+            "hotkeyA": "5GbxGHN38nvhzNyLd5eSinCniQjshEvpuhQVjantdgTfiEhN",
+            "hotkeyB": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "stakeA": 1.528625807,
+            "stakeB": 250587.782604897,
+            "cosine": 0.9999999999999999,
+            "blockLag": 11,
+            "likelyLeaderUid": 252,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 6,
+            "uidB": 252,
+            "hotkeyA": "5FLoWCDovMPeH3Gv4syQSZ8TuKcMv6N27g8diDU8zJSeRv8m",
+            "hotkeyB": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "stakeA": 1.348501811,
+            "stakeB": 250587.782604897,
+            "cosine": 0.9999999999999999,
+            "blockLag": 6,
+            "likelyLeaderUid": 252,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 158,
+            "uidB": 252,
+            "hotkeyA": "5DqctMkKx7dQqYojkjvJhCxY8tqkEfWtJCJu3bd3K39VUiQB",
+            "hotkeyB": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+            "stakeA": 0.168516156,
+            "stakeB": 250587.782604897,
+            "cosine": 0.9999999999999999,
+            "blockLag": 1,
+            "likelyLeaderUid": 252,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 61,
+            "uidB": 234,
+            "hotkeyA": "5GRbxcRk3x7DqTsyi9ucGVsF43hrSLM7CXmiSWjr7UeKCdXc",
+            "hotkeyB": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
+            "stakeA": 1461.92140921,
+            "stakeB": 13739.235114678,
+            "cosine": 0.9999999999999999,
+            "blockLag": 4,
+            "likelyLeaderUid": 61,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 220,
+            "uidB": 234,
+            "hotkeyA": "5GbxGHN38nvhzNyLd5eSinCniQjshEvpuhQVjantdgTfiEhN",
+            "hotkeyB": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
+            "stakeA": 1.528625807,
+            "stakeB": 13739.235114678,
+            "cosine": 0.9999999999999999,
+            "blockLag": 1,
+            "likelyLeaderUid": 234,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 6,
+            "uidB": 234,
+            "hotkeyA": "5FLoWCDovMPeH3Gv4syQSZ8TuKcMv6N27g8diDU8zJSeRv8m",
+            "hotkeyB": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
+            "stakeA": 1.348501811,
+            "stakeB": 13739.235114678,
+            "cosine": 0.9999999999999999,
+            "blockLag": 4,
+            "likelyLeaderUid": 6,
+            "sharedTargets": 14
+          },
+          {
+            "uidA": 158,
+            "uidB": 234,
+            "hotkeyA": "5DqctMkKx7dQqYojkjvJhCxY8tqkEfWtJCJu3bd3K39VUiQB",
+            "hotkeyB": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
+            "stakeA": 0.168516156,
+            "stakeB": 13739.235114678,
+            "cosine": 0.9999999999999999,
+            "blockLag": 9,
+            "likelyLeaderUid": 158,
+            "sharedTargets": 14
+          }
+        ]
+      },
+      "yumaParity": {
+        "detectedMode": "Yuma v2",
+        "liveIncentiveCorrelation": 0.9999999967330121,
+        "liveDividendCorrelation": 0.9780585512853934,
+        "incentiveMae": 2.7005157565301196e-7
+      },
+      "dtaoPool": {
+        "taoIn": 178910.446561523,
+        "alphaIn": 3417274.172144497,
+        "alphaOut": 3564355.181839218,
+        "spotPriceTao": 0.05235472413067999,
+        "movingPrice": 0.0527844256721437,
+        "taoEmissionPerBlock": 0.006726064,
+        "tenPctUnstakeImpactPct": -17.99833430599096
+      },
+      "findings": [
+        {
+          "severity": "HIGH",
+          "code": "LOW_NAKAMOTO",
+          "message": "Nakamoto coefficient (51% kappa takeover) is only 1 validator(s) — vulnerable to consensus capture."
+        },
+        {
+          "severity": "HIGH",
+          "code": "WEIGHT_COPYING_CLUSTER",
+          "message": "13 validators (98.6% stake) exhibit cosine >= 0.985 weight similarity; enable Commit-Reveal v3 & Liquid Alpha."
+        },
+        {
+          "severity": "MEDIUM",
+          "code": "HIGH_INCENTIVE_CONCENTRATION",
+          "message": "Miner incentive Gini is 0.984 — verify top miners aren't exploiting scoring loopholes."
+        }
+      ]
+    }
+  }
+}
